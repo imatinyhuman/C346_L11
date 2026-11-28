@@ -15,5 +15,5 @@ The Vowels and Consonants App is a mobile application developed using React Nati
 
 **Screenshots:**
 
-![Vowels and Consonants App](Screenshots/Vowels and Consonants App.png)
+![Vowels and Consonants App](Screenshots/vowels-and-consonants.png)
 
