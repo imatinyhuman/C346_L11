@@ -1,6 +1,6 @@
 Vowels and Consonants App
 
-## roject Overview
+## Project Overview
 The Vowels and Consonants App is a mobile application developed using React Native. It allows users to manage letters of the alphabet by organising them into two categories: Vowels and Consonants.
 
 ## Features
@@ -14,6 +14,5 @@ The Vowels and Consonants App is a mobile application developed using React Nati
 # Screenshots of App
 
 **Screenshots:**
-
-![Vowels and Consonants App](Screenshots/vowels-and-consonants.png)
+![Vowels and Consonants App](Screenshots/Vowels%20and%20Consonants.png)
 
